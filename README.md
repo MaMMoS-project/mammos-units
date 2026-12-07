@@ -1,7 +1,6 @@
 # mammos-units
 
-`mammos-units` is a units package built on top of Astropy units.
-It provides additional functionality for magnetic units.
+Astropy units extended for magnetic materials.
 
 | Description   | Badge                                                                                                                                                                                                                                                                                                    |
 |---------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
