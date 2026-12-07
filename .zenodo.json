@@ -32,7 +32,7 @@
     }
   ],
   "title": "mammos-units",
-  "description": "Magnetic units package built on top of Astropy units",
+  "description": "Astropy units extended for magnetic materials.",
   "upload_type": "software",
   "license": "mit",
   "language": "eng",
